@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <title>JagoNews24 | News 24</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body{
+            margin:0;
+            font-family: SolaimanLipi, SiyamRupali, Arial, sans-serif;
+            background:#f2f2f2;
+        }
+
+        /* Top Ad */
+        .top-ad{
+            background:#e60073;
+            color:#fff;
+            text-align:center;
+            padding:15px;
+            font-size:22px;
+            font-weight:bold;
+        }
+
+        /* Header */
+        header{
+            background:#fff;
+            text-align:center;
+            padding:15px 0;
+            border-bottom:1px solid #ddd;
+        }
+
+        header h1{
+            margin:0;
+            font-size:38px;
+            font-weight:bold;
+        }
+
+        header h1 span{
+            color:#e60000;
+        }
+
+        header p{
+            margin:5px 0 0;
+            font-size:14px;
+            color:#555;
+        }
+
+        /* Navbar */
+        nav{
+            background:#c60000;
+        }
+
+        nav ul{
+            list-style:none;
+            margin:0;
+            padding:0;
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:center;
+        }
+
+        nav ul li{
+            padding:12px 15px;
+            color:#fff;
+            font-size:15px;
+            cursor:pointer;
+        }
+
+        nav ul li:hover{
+            background:#a50000;
+        }
+
+        /* Layout */
+        .container{
+            max-width:1200px;
+            margin:20px auto;
+            display:grid;
+            grid-template-columns:3fr 1fr;
+            gap:20px;
+        }
+
+        /* Breadcrumb */
+        .breadcrumb{
+            font-size:14px;
+            color:#777;
+            margin-bottom:10px;
+        }
+
+        /* Category */
+        .category{
+            color:#1a73e8;
+            font-size:20px;
+            font-weight:bold;
+            margin-bottom:5px;
+        }
+
+        /* Title */
+        .title{
+            font-size:30px;
+            font-weight:bold;
+            line-height:1.4;
+            margin-bottom:10px;
+        }
+
+        .meta{
+            font-size:14px;
+            color:#666;
+            margin-bottom:20px;
+        }
+
+        /* Image */
+        .news-image{
+            width:100%;
+            height:350px;
+            background:#ccc;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            font-size:18px;
+            color:#444;
+        }
+
+        /* Sidebar */
+        .sidebar{
+            background:#fff;
+            padding:15px;
+        }
+
+        .sidebar h3{
+            border-bottom:2px solid #c60000;
+            padding-bottom:5px;
+            margin-bottom:10px;
+        }
+
+        .sidebar p{
+            margin:8px 0;
+            font-size:15px;
+        }
+
+        /* Footer */
+        footer{
+            margin-top:40px;
+            background:#222;
+            color:#ccc;
+            text-align:center;
+            padding:15px;
+            font-size:14px;
+        }
+
+        /* Responsive */
+        @media(max-width:768px){
+            .container{
+                grid-template-columns:1fr;
+            }
+            .title{
+                font-size:24px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Advertisement -->
+    <div class="top-ad">
+        মাই অফারস-এ অফার নিন, প্রতিদিন
+    </div>
+
+    <!-- Header -->
+    <header>
+        <h1>Jago<span>News24</span></h1>
+        <p>দেশজুড়ে সর্বশেষ সংবাদ</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li>সর্বশেষ</li>
+            <li>বাংলাদেশ</li>
+            <li>দেশজুড়ে</li>
+            <li>অর্থনীতি</li>
+            <li>আন্তর্জাতিক</li>
+            <li>খেলাধুলা</li>
+            <li>বিনোদন</li>
+            <li>ভিডিও</li>
+            <li>EN</li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+
+        <!-- News Content -->
+        <div>
+            <div class="breadcrumb">
+                হোম / দেশজুড়ে
+            </div>
+
+            <div class="category">
+                স্বতঃস্ফূর্তভাবে পরিচালনার দাবি
+            </div>
+
+            <div class="title">
+                আঁধার কাটিয়ে প্রাণের আলোয় রোকেয়া স্মৃতিস্তম্ভ
+            </div>
+
+            <div class="meta">
+                নিজস্ব প্রতিবেদক | প্রকাশিত: ০৫:৪৫ পিএম, ০৯ ডিসেম্বর ২০২৫
+            </div>
+
+            <div class="news-image">
+                সংবাদ সম্পর্কিত ছবি
+            </div>
+
+            <p style="margin-top:20px;font-size:17px;line-height:1.8;">
+                দীর্ঘদিন অবহেলায় থাকা রোকেয়া স্মৃতিস্তম্ভ নতুন করে আলোচনায় এসেছে।
+                স্থানীয়দের উদ্যোগে এটি সংস্কারের দাবি উঠেছে...
+            </p>
+        </div>
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <h3>সর্বশেষ</h3>
+            <p>► নতুন সড়ক উদ্বোধন</p>
+            <p>► গ্রামে ফিরছে শিক্ষার আলো</p>
+            <p>► স্মৃতিস্তম্ভ সংস্কারের দাবি</p>
+            <p>► স্থানীয়দের মানববন্ধন</p>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        © ২০২৫ | JagoNews24 (Demo HTML Design)
+    </footer>
+
+</body>
+</html>
